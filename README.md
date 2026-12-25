@@ -25,5 +25,5 @@ TaskFlow is a simple and user-friendly Todo List application built with Flutter.
 3. Run `flutter pub get`.
 4. Run `flutter run`.
 
-#### AI Usage 
+## AI Usage Statement
 ChatGPT (OpenAI) was used as an AI learning assistant during the development of this project. It helped explain Flutter and Dart concepts, provide coding guidance, suggest implementations, and troubleshoot errors. I reviewed, tested, and adapted the code while developing the application. AI assistance is acknowledged transparently as part of the development process.
